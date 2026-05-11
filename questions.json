@@ -1,0 +1,235 @@
+{
+  "heading": "G9_Algebraic Foundations, Translating Expressions and Basic Operations",
+  "topics": [
+    {
+      "heading": "Algebraic Foundations, Translating Expressions and Basic Operations",
+      "questions": [
+   
+  {
+  "questionNo": 1,
+  "question": ["Look at the expression:<br>4x - 5y + 6z - 7<br>Which part of this expression is the constant term? "],
+  "options": ["4x", "6z", "-5y", "-7"],
+  "answer": 3
+},
+{
+  "questionNo": 2,
+  "question": ["Which expression correctly represents \"ten more than x\"? "],
+  "options": [
+    "10 - x",
+    "x + 10",
+    "10 < x",
+    {"fraction": {"numerator": "x", "denominator": "10"}}
+  ],
+  "answer": 1
+},
+{
+  "questionNo": 3,
+  "question": ["In the algebraic term -10abc, what is the coefficient? "],
+  "options": ["10", "-10", "a", "abc"],
+  "answer": 1
+},
+{
+  "questionNo": 4,
+  "question": ["What is the correct standard algebraic format for writing \"y multiplied by -5 multiplied by x multiplied by z\"? "],
+  "options": ["y-5xz", "-5yxz", "-5xyz", "5xyz"],
+  "answer": 2
+},
+{
+  "questionNo": 5,
+  "question": ["Which expression represents \"five less than thrice x\"? "],
+  "options": ["3x - 5", "5x + 3", "5 - 3x", "5(x + 3)"],
+  "answer": 0
+},
+{
+  "questionNo": 6,
+  "question": ["Select expression that does not mean the exact same thing as \"the product of 5, y and z\"."],
+  "options": ["5yz", "y + 4", "5 * y * z", "y(5)z"],
+  "answer": 1
+},
+{
+  "questionNo": 7,
+  "hasPower": true,
+  "question": [
+    "Q7. Write an expression for \"the cube of the difference of x and y\". <br>",
+    "Build the expression step by step: <br>",
+    "___dropdown___ ___dropdown___ ___dropdown___ ___dropdown___ ___dropdown___",
+    "<sup><input type='text' id='power_0' class='answer-input' style='width:30px;height:25px;font-size:0.8em;border:2px solid #667eea;border-radius:4px;text-align:center;outline:none;padding:0;' /></sup>"
+  ],
+  "dropdown": [
+    ["(", "[", "{"],
+    ["x", "y"],
+    ["-", "+", "×"],
+    ["x", "y"],
+    [")", "]", "}"]
+  ],
+  "input": ["", "", "", "", ""],
+  "answer": ["(", "x", "-", "y", ")", "3"]
+},
+{
+  "questionNo": 8,
+  "question": [
+    "Write an expression for \"the sum of a, b and c is divided by 11\". <br>",
+    {"fraction": {"numerator": "______", "denominator": "______"}}
+  ],
+  "input": ["", ""],
+  "answer": ["a+b+c", "11"]
+},
+{
+  "questionNo": 9,
+  "question": ["A pen costs $10. Which expression shows the total cost of buying '3t' pens? "],
+  "options": [
+    "10 + 3t",
+    {"fraction": {"numerator": "10", "denominator": "t"}},
+    "30t",
+    "t - 30"
+  ],
+  "answer": 2
+},
+{
+  "questionNo": 10,
+  "question": ["You have 512g of almonds to share equally among 'C' children. How many grams does each child get? "],
+  "options": [
+    "512 - C",
+    {"fraction": {"numerator": "512", "denominator": "C"}},
+    {"fraction": {"numerator": "C", "denominator": "512"}},
+    "512C"
+  ],
+  "answer": 1
+},
+{
+  "questionNo": 11,
+  "question": [
+    "Write an expression for the total number of tickets needed for 5 boys and 'g' girls. <br>",
+    "______"
+  ],
+  "input": [""],
+  "answer": ["5+g"]
+},
+{
+  "questionNo": 12,
+  "question": ["Evaluate the following expression if a = 2, b = -3, and c = 4.<br>3a - 5(a - 7c) "],
+  "options": ["136", "135", "357", "130"],
+  "answer": 0
+},
+{
+  "questionNo": 13,
+  "question": ["Evaluate the following expression if m = 5 and n = -2.<br>m³ + 5n "],
+  "options": ["125", "115", "222", "-115"],
+  "answer": 1
+},
+{
+  "questionNo": 14,
+  "question": ["Evaluate the following expression if a = 2, b = -4, and c = 5.<br>b³ - a²c "],
+  "options": ["-84", "84", "-77", "77"],
+  "answer": 0
+},
+{
+  "questionNo": 15,
+  "question": [
+    "Evaluate the following expression if a = 3, b = -1, and c = 5: <br>",
+    {"fraction": {"numerator": "a + b", "denominator": "b + c"}},
+    " <br>",
+    "(Complete the steps by filling the blank boxes given below) <br>",
+    "Step 1: Plug the numbers into the numerator: ______ + ______ <br>",
+    "Step 2: Plug the numbers into the denominator: ______ + ______ <br>",
+    "Step 3: Solve the numerator first: ______ <br>",
+    "Step 4: Solve the denominator: ______ <br>",
+    "Step 5: Divide the numerator by the denominator: ",
+    {"fraction": {"numerator": "______", "denominator": "______"}},
+    " = ",
+    {"fraction": {"numerator": "______", "denominator": "______"}}
+  ],
+  "input": ["", "", "", "", "", "", "", "", "", ""],
+  "answer": ["3", "-1", "-1", "5", "2", "4", "2", "4", "1", "2"]
+},
+{
+  "questionNo": 16,
+  "question": ["Simplify the expression:<br>3 * 3b * 5c "],
+  "options": ["45bc", "335bc", "32bc", "6 + bc"],
+  "answer": 0
+},
+{
+  "questionNo": 17,
+  "question": ["Simplify the expression:<br>-4qr multiplied by 6pq "],
+  "options": ["18p²q", "-24pq²r", "-18p²qr", "-46pq²r"],
+  "answer": 1
+},
+{
+  "questionNo": 18,
+  "question": ["Simplify the expression:<br>-4b * 2ab "],
+  "options": ["-8ab²", "-5ab²", "-6a²b²", "6ab²"],
+  "answer": 0
+},
+{
+  "questionNo": 19,
+  "question": [
+    "Simplify:<br>3a multiplied by 7b multiplied by 2c <br>",
+    "(Complete the steps by filling the blank boxes given below) <br>",
+    "Step 1: Multiply all the coefficients (numbers) together (write final value): ______ <br>",
+    "Step 2: Collect all the pronumerals (letters) together (write the expression showing multiplication of pronumerals): ______ <br>",
+    "Step 3: Write the final combined term in alphabetical order: ______"
+  ],
+  "input": ["", "", ""],
+  "answer": ["42", "abc", "42abc"]
+},
+{
+  "questionNo": 20,
+  "question": ["Which of the following expressions will not simplify to 24xy²?"],
+  "options": ["6x * 4y²", "12xy * 2y", "6y * 2x * 2y", "2x * 6xy"],
+  "answer": 3
+},
+{
+  "questionNo": 21,
+  "question": ["Simplify the expression:<br>", {"fraction": {"numerator": "6ab", "denominator": "18b"}}, " "],
+  "options": [
+    "3a",
+    {"fraction": {"numerator": "a", "denominator": "3"}},
+    "12a",
+    {"fraction": {"numerator": "ab", "denominator": "3"}}
+  ],
+  "answer": 1
+},
+{
+  "questionNo": 22,
+  "question": ["Simplify the following expression:<br>24xy ÷ 8y "],
+  "options": ["3x", "3y", "16x", "3xy"],
+  "answer": 0
+},
+{
+  "questionNo": 23,
+  "question": [
+    "Simplify the expression: ", {"fraction": {"numerator": "16x²y", "denominator": "4xy"}}, " <br>",
+    "Step 1: Divide the coefficients (", {"fraction": {"numerator": "16", "denominator": "4"}}, "): ",
+    {"fraction": {"numerator": "______x²y", "denominator": "______xy"}},
+    " <br>",
+    "Step 2: Cancel the letters (", {"fraction": {"numerator": "x²y", "denominator": "xy"}}, "). Remember x² is x * x: 4 × ______ <br>",
+    "Step 3: Final answer: ______"
+  ],
+  "input": ["", "", "", ""],
+  "answer": ["4", "1", "x", "4x"]
+},
+{
+  "questionNo": 24,
+  "question": ["Simplify the expression:<br>24m²n ÷ 6mn "],
+  "options": ["4n", "18m", "4m", "4mn"],
+  "answer": 2
+},
+{
+  "questionNo": 25,
+  "question": ["Does y = 3 satisfy the equation 4y - 1 = 11? "],
+  "options": ["Yes", "No"],
+  "answer": 0
+},
+{
+  "questionNo": 26,
+  "question": ["Which value of 'k' makes the equation 3k + 2 = 14 true? "],
+  "options": ["12", "6", "4", "-4"],
+  "answer": 2
+}
+
+]
+
+
+    }
+  ]
+}
